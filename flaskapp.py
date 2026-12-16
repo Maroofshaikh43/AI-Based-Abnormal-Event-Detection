@@ -17,23 +17,17 @@ from datetime import datetime
 
 app = Flask(__name__)
 
-app.config['SECRET_KEY'] = 'muhammadmoin'
+app.config['SECRET_KEY'] = os.environ.get('FLASK_SECRET_KEY', 'change-me')
 app.config['UPLOAD_FOLDER'] = 'static/files'
 
 
-# # Configure Cloudinary vamshi
+# Cloudinary credentials come from environment variables (see README)
 cloudinary.config(
-    cloud_name='dohsb154b',
-    api_key='434323153877657',
-    api_secret='R9G2p7aidIDBvB3_zegHPrQdbHU'
+    cloud_name=os.environ.get('CLOUDINARY_CLOUD_NAME'),
+    api_key=os.environ.get('CLOUDINARY_API_KEY'),
+    api_secret=os.environ.get('CLOUDINARY_API_SECRET')
 )
 
-
-# cloudinary.config(
-#     cloud_name="dfceagnv7",
-#     api_key="975278638957374",
-#     api_secret="ScKo_cq8npUKTyDLkSY-vADcDtw"
-# )
 # User class (if using a database)
 class User:
     def __init__(self, username, password, is_admin):
