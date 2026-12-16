@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Large data and outputs
+datasets/**/images/
+datasets/**/labels/
+datasets/**/train/
+datasets/**/valid/
+datasets/**/test/
+saved_videos/
+static/files/
