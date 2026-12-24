@@ -57,6 +57,23 @@
         text-decoration:none;
         width:100%;
         }
+        .about{
+        max-width:900px;
+        margin:40px auto;
+        padding:20px 40px;
+        color:#333;
+        line-height:1.7;
+        text-align:left;
+        }
+        .about h1{
+        margin-bottom:10px;
+        text-align:center;
+        text-transform:uppercase;
+        letter-spacing:3px;
+        }
+        .about p{
+        font-size:18px;
+        }
         .details{
         height:80px;
         margin:40px;
@@ -136,6 +153,7 @@
             <li><a href="/FrontPage">Video</a></li>
             <li><a href="/webcam">LiveWebcam</a></li>
             <li><a href="/rtsp_feed">RTSP Feed</a></li>
+            <li><a href="#about">About</a></li>
             </ul>
         </nav>
     </header>
@@ -143,6 +161,20 @@
     <header class="main-image">
     </header>
 
+    <section class="about" id="about">
+        <h1>About</h1>
+        <p>
+            AI-Based Abnormal Event Detection is a computer-vision system designed to identify
+            unusual or dangerous activity in live camera feeds and recorded videos. It uses a
+            YOLOv8 model to detect accidents, fights, chain snatching and kidnapping in CCTV footage.
+        </p>
+        <p>
+            When an incident is detected, the system draws a bounding box around the event,
+            raises an audio alert, saves a short video clip and adds it to the web dashboard.
+            Authorised users can review incidents by event type, date, time and location to
+            support a faster emergency response.
+        </p>
+    </section>
 
     <section class="details">
         <h1>Sample Results</h1>

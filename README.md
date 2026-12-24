@@ -4,6 +4,14 @@ Real-time computer vision system that watches CCTV or recorded video and flags f
 
 Built as a final-year B.E. (AI & ML) project.
 
+## About
+
+AI-Based Abnormal Event Detection is a computer-vision project designed to identify unusual or dangerous activity in live camera feeds and recorded videos. It uses a YOLOv8 object-detection model to monitor CCTV footage for accidents, fights, chain snatching and kidnapping.
+
+When an incident is detected, the system highlights it in the video stream, raises an audio alert, saves a short video clip and sends the evidence to the web dashboard. The dashboard allows authorised users to review recorded events and quickly identify the event type, date, time and location.
+
+The project combines real-time video processing, deep learning, alert generation and incident review in one Flask-based application. It was developed as a final-year B.E. (AI & ML) project to demonstrate how AI-assisted surveillance can support faster emergency response.
+
 <!-- Add a demo GIF here: a 5–10 second clip of a detection with the bounding box and label visible. -->
 <!-- ![Demo](docs/demo.gif) -->
 
